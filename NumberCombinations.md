@@ -1,0 +1,1 @@
+NumberCombinations is a program that utilizes a genetic algorithm to find an expression that evaluates to a given target. 
